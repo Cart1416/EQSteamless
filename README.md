@@ -1,23 +1,23 @@
 # EpicQuest steamless
 <br>
-Play **EpicQuest** without **Steam**!  
-This works by using a web auth token to log into the game instead of getting one with Steam  
-The login script does **not** have the option to create an account, please make an account on another device or ask a friend. 
 
+Play **EpicQuest** without **Steam**!  
+Gets an auth token without Steam and sends it to the game with a proxy  
+The login script does **not** have the option to create an account, please make an account on another device or ask a friend. 
 Note: you may be randomly logged out every few hours (idk the exact time) just run login.py again if the game is stuck in a loop  
 This also works with [Goldberg](https://mr_goldberg.gitlab.io/goldberg_emulator/)  
 ## Requirements
 Python 3.14 (3.15 may not work yet)  
 python modules will be installed automatically 
-## How to use (gui)
+## Quick start (gui)
 Download repo (green code btn -> download zip)  
 Extract zip  
-Put these files into EpicQuest game folder (replace existing files)  
+Put the BepInEx plugin into EpicQuest's plugins folder (required on Linux)  
 Run eqSteamlessGUI.pyw  
 May take a few minutes to install packages  
 login in the gui  
+start proxy  
 run game  
-click start proxy  
 ## How to use (command line)
 **First time setup:**  
 Download repo (green code btn -> download zip)  
@@ -26,7 +26,7 @@ Put these files into EpicQuest game folder (replace existing files)
 Run login.py with python3 to generate auth token (do not share auth.txt!)  
 <br>
 **Play**  
-You need Steam open unless using Goldberg.  
+You need Steam open unless using [Goldberg](https://mr_goldberg.gitlab.io/goldberg_emulator/).  
 Start EpicQuest (RecRoom.exe)  
 Wait for game to show login screen  
 On Windows: run startAuthProxy.bat  
