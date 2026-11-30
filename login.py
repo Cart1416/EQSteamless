@@ -3,11 +3,14 @@ import installDependencies
 import requests # type: ignore
 import getpass
 import json
+import secrets
+import string
 
 modifyKey = True
 valueToPutInKey = "aGVsbG8gcmFuZG9tIHBlcnNvbiwgZ2FiZSBuZXJmZWQgdGhlIHdlYiBhdXRoIHNvIEkgcHV0IHNvbWUgZ2FyYmFnZSBpbiBoZXJlIHRvIG1ha2UgaXQgd29yayBhZ2Fpbg=="
 
-url = "https://auth.epicquest.app/connect/token/web"
+#url = "https://auth.epicquest.app/connect/token/web"
+url = "https://eq-auth.gabethefirst.com/connect/token"
 
 
 headers = {
@@ -21,19 +24,35 @@ headers = {
     )
 }
 
+alphabet = string.ascii_letters + string.digits
+
 def authenticate(username, password):
     success = False
+    """
     form = {
         "username": username,
         "password": password,
         "Client": "eq_web",
         "RedirectUri": "https://epicquest.app/login/post",
     }
+    """
+    body = {
+        "grant_type": "password",
+        "username": username,
+        "password": password,
+        "platform": "-1",
+        "platform_id": ''.join(secrets.choice(alphabet) for _ in range(32)),
+        "device_id": ''.join(secrets.choice(alphabet) for _ in range(32)),
+        "device_class": "420",
+        "ver": "20210804",
+        "platform_auth": {"AuthToken":''.join(secrets.choice(alphabet) for _ in range(32))}
+    }
     try:
         response = requests.post(
             url,
             headers=headers,
-            files={key: (None, value) for key, value in form.items()},
+            data=body,
+            #files={key: (None, value) for key, value in form.items()},
             timeout=30
         )
 
