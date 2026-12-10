@@ -34,6 +34,11 @@ On Linux: run startAuthProxy.sh in terminal
 In game press F1 to reload the login screen (or any other way to reload it)  
 <br>
 On Linux it is important to run the sh script after the game reaches the login screen or else it won't be able to connect 
+## Troubleshooting
+I may add more onto this later  
+**Error creating textual authentication agent (Linux)**  
+Make sure you have pkexec installed and working  
+Or just run sudo startAuthProxy.sh
 ## AI
 Only part made with AI was LoginScreenReload because C# sucks  
 Everything else is human slop  
