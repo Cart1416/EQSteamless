@@ -4,7 +4,7 @@
 Play **EpicQuest** without **Steam**!  
 Gets an auth token without Steam and sends it to the game with a proxy  
 The login script does **not** have the option to create an account, please make an account on another device or ask a friend. 
-Note: you may be randomly logged out every few hours (idk the exact time) just run login.py again if the game is stuck in a loop  
+Note: you may be randomly logged out every few hours (idk the exact time) just click login again if the game is stuck in a loop  
 This also works with [Goldberg](https://mr_goldberg.gitlab.io/goldberg_emulator/)  
 ## Requirements
 Python 3.14 (3.15 may not work yet)  
