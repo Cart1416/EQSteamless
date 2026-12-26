@@ -15,13 +15,16 @@ May take a few minutes to install packages
 login in the gui  
 start proxy  
 run game  
-## How to use (command line)
+<details>
+<summary>Command line instructions</summary>  
+
 **First time setup:**  
 Download repo (green code btn -> download zip)  
 Extract zip  
 Put these files into EpicQuest game folder (replace existing files)  
 Run login.py with python3 to generate auth token (do not share auth.txt!)  
 <br>
+
 **Play**  
 You need Steam open unless using [Goldberg](https://mr_goldberg.gitlab.io/goldberg_emulator/).  
 Start EpicQuest (RecRoom.exe)  
@@ -30,7 +33,9 @@ On Windows: run startAuthProxy.bat
 On Linux: run startAuthProxy.sh in terminal  
 In game press F1 to reload the login screen (or any other way to reload it)  
 <br>
-On Linux it is important to run the sh script after the game reaches the login screen or else it won't be able to connect 
+On Linux it is important to run the sh script after the game reaches the login screen or else it won't be able to connect  
+</details>
+
 ## Troubleshooting
 I may add more onto this later  
 **Error creating textual authentication agent (Linux)**  
